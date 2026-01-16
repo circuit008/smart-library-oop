@@ -1,0 +1,50 @@
+{
+    "books": [
+        {
+            "type": "PhysicalBook",
+            "id": "B1",
+            "title": "Python 101",
+            "author": "Author A",
+            "copies": 3
+        },
+        {
+            "type": "EBook",
+            "id": "B2",
+            "title": "Learn OOP",
+            "author": "Author B",
+            "file_size_mb": 5
+        },
+        {
+            "type": "PhysicalBook",
+            "id": "01",
+            "title": "parle francais",
+            "author": "francais",
+            "copies": 50
+        },
+        {
+            "type": "PhysicalBook",
+            "id": "02",
+            "title": "delf",
+            "author": "janina",
+            "copies": 3
+        }
+    ],
+    "members": [
+        {
+            "member_id": "M1",
+            "name": "Alice",
+            "borrowed_books": []
+        },
+        {
+            "member_id": "01",
+            "name": "iasin",
+            "borrowed_books": []
+        },
+        {
+            "member_id": "03",
+            "name": "giasin",
+            "borrowed_books": []
+        }
+    ],
+    "loans": []
+}
